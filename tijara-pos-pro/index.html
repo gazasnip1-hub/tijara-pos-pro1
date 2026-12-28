@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><meta name="description" content="نظام كاشير وإدارة متجر">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css"><title>تِجارة POS</title>
+</head>
+<body>
+<div id="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><span class="brand-mark">ت</span><div><b>تِجارة POS</b><small>إدارة متجرك بسهولة</small></div></div>
+  <nav id="nav">
+    <button class="nav active" data-page="dashboard">▦ <span>الرئيسية</span></button>
+    <button class="nav" data-page="sell">＋ <span>نقطة البيع</span></button>
+    <button class="nav" data-page="products">▤ <span>المنتجات والمخزون</span></button>
+    <button class="nav" data-page="customers">♙ <span>العملاء والديون</span></button>
+    <button class="nav" data-page="transactions">⇄ <span>سجل العمليات</span></button>
+    <button class="nav" data-page="reports">▥ <span>التقارير</span></button>
+    <button class="nav" data-page="settings">⚙ <span>الإعدادات والنسخ</span></button>
+  </nav>
+  <div class="side-foot"><span class="status-dot"></span> يعمل محلياً دون إنترنت</div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="icon-btn mobile-menu" id="menuBtn">☰</button><div><div class="eyebrow">نظام إدارة المتجر</div><h1 id="pageTitle">الرئيسية</h1></div><div class="top-actions"><span class="today" id="today"></span><button class="primary small" data-go="sell">＋ بيع جديد</button></div></header>
+<section id="content" class="content"></section>
+<footer>تِجارة POS <span>•</span> بياناتك محفوظة على هذا الجهاز</footer>
+</main>
+</div>
+<div id="modalRoot"></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
